@@ -1,0 +1,7 @@
+== updateflex ==
+
+ cd ~/src/flex &&
+ git checkout master &&
+ git cvsimport -d :pserver:anonymous@flex.cvs.sourceforge.net:/cvsroot/flex flex &&
+ git rebase master patches-sent-to-will &&
+ git rebase patches-sent-to-will patch-queue
