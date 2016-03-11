@@ -2,9 +2,7 @@
 
 The ultimate goal of this project is to enable flex to generate scanners in PHP.  The intermediate goal is to transform flex's engine to something more Bison-like which allows different skeletons for different languages more easily.
 
-This repository was created with `git cvsimport` without an `author-conv-file` which means that it shouldn't be used for anything other than providing patches back to flex.
-
-There are two types of branches in this repository.  `master`, `flex-2-5-6-branch` and `m4` reflect the branches available in the CVS repository.
+There are three main development branches in this repository:
 
 * `m4-nopreproc` is branched off `master` and removes the m4 preprocessing of the skeleton file.
 
